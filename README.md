@@ -1,4 +1,4 @@
-# CS4676 Final Project: Classification and Detection with Convolutional Neural Networks
+# CS6476 Final Project: Classification and Detection with Convolutional Neural Networks
 
 An end-to-end computer vision system to detect and classify multi-digit house numbers from natural scene images and video using Maximally Stable Extremal Regions (MSER) and Convolutional Neural Networks (CNN / VGG16).
 
